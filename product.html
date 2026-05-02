@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Earpods Products</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+        }
+
+        /* Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #111;
+            padding: 15px 30px;
+        }
+
+        .logo {
+            color: white;
+        }
+
+        .menu {
+            list-style: none;
+            display: flex;
+        }
+
+        .menu li {
+            margin: 0 15px;
+        }
+
+        .menu a {
+            text-decoration: none;
+            color: white;
+        }
+
+        .menu a:hover {
+            color: #00adb5;
+        }
+
+        /* Title */
+        .title {
+            text-align: center;
+            padding: 30px;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        /* Product Layout */
+        .product-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            padding: 20px 40px;
+        }
+
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+            transition: 0.3s;
+        }
+
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .product-card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .product-details {
+            padding: 15px;
+        }
+
+        .product-details h3 {
+            margin-bottom: 10px;
+        }
+
+        .description {
+            font-size: 14px;
+            color: #555;
+        }
+
+        .price {
+            margin: 10px 0;
+            color: #00adb5;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .buttons {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .buttons button {
+            padding: 8px 12px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .cart-btn {
+            background: #00adb5;
+            color: white;
+        }
+
+        .buy-btn {
+            background: #111;
+            color: white;
+        }
+
+        .buttons button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h2 class="logo">Earpods</h2>
+        <ul class="menu">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Cart</a></li>
+        </ul>
+    </nav>
+
+    <!-- Title -->
+    <div class="title">Earpods Collection</div>
+
+    <!-- Product Section -->
+    <div class="product-container">
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1585386959984-a4155224a1ad" alt="">
+            <div class="product-details">
+                <h3>Apple AirPods Pro</h3>
+                <p class="description">Active Noise Cancellation, Spatial Audio, Wireless Charging Case.</p>
+                <p class="price">₹19,999</p>
+                <div class="buttons">
+                    <button class="cart-btn">Add to Cart</button>
+                    <button class="buy-btn">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db" alt="">
+            <div class="product-details">
+                <h3>Boat Airdopes 141</h3>
+                <p class="description">42H Playtime, Fast Charging, Bluetooth v5.0.</p>
+                <p class="price">₹2,499</p>
+                <div class="buttons">
+                    <button class="cart-btn">Add to Cart</button>
+                    <button class="buy-btn">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.unsplash.com/photo-1590658268037-6bf12165a8df" alt="">
+            <div class="product-details">
+                <h3>Realme Buds Air 3</h3>
+                <p class="description">ANC, 30H Battery, Ultra-low latency gaming mode.</p>
+                <p class="price">₹3,999</p>
+                <div class="buttons">
+                    <button class="cart-btn">Add to Cart</button>
+                    <button class="buy-btn">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="product-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRVOOs3z1tRZZy2mKj48OICd6vFt-ftzhoog&s" alt="">
+            <div class="product-details">
+                <h3>OnePlus Buds Z2</h3>
+                <p class="description">Active Noise Cancellation, 38H Battery, Fast Pairing.</p>
+                <p class="price">₹4,999</p>
+                <div class="buttons">
+                    <button class="cart-btn">Add to Cart</button>
+                    <button class="buy-btn">Buy Now</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
